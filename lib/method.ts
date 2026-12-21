@@ -12,7 +12,7 @@ function calculcateCritMatrix(matrix: string[][] | number[][]): AHPCritResult {
     : (matrix as number[][]);
 
   const normalizedMatrix = AHPCrit.normalizeMatrix(originalMatrix);
-  const weightsCriteria = AHPCrit.calculateCriteriaWeight(originalMatrix);
+  const weightsCriteria = AHPCrit.calculateCriteriaWeight(normalizedMatrix);
   const lamdaMax = AHPCrit.calculateLamdaMax(originalMatrix, weightsCriteria);
   const n = AHPCrit.getMatrixOrders(originalMatrix);
   const CI = AHPCrit.calculateConsistencyIndex(lamdaMax, n);
@@ -68,7 +68,7 @@ function calculateAltMatrix(matrix: string[][][] | number[][][]) {
 
   const normalized = AHPAlt.normalizeMatrixAlt(originalMatrix);
   const sumAlt = AHPAlt.countTotalAlterEachColumn(originalMatrix);
-  const weightAlt = AHPAlt.calculateCriteriaWeightAlt(originalMatrix);
+  const weightAlt = AHPAlt.calculateCriteriaWeightAlt(normalized);
   const lamdaMax = AHPAlt.calculateLambdaMax(originalMatrix, weightAlt);
   const n = AHPAlt.getMatrixOrdersForAlt(originalMatrix);
   const Ci = AHPAlt.calculateConsistencyIndexForAlt(lamdaMax, n);

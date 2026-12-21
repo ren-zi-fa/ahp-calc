@@ -12,7 +12,7 @@ function calculcateCritMatrix(matrix) {
         ? ahpCrit_1.AHPCrit.convertStringMatrixToNumber(matrix)
         : matrix;
     const normalizedMatrix = ahpCrit_1.AHPCrit.normalizeMatrix(originalMatrix);
-    const weightsCriteria = ahpCrit_1.AHPCrit.calculateCriteriaWeight(originalMatrix);
+    const weightsCriteria = ahpCrit_1.AHPCrit.calculateCriteriaWeight(normalizedMatrix);
     const lamdaMax = ahpCrit_1.AHPCrit.calculateLamdaMax(originalMatrix, weightsCriteria);
     const n = ahpCrit_1.AHPCrit.getMatrixOrders(originalMatrix);
     const CI = ahpCrit_1.AHPCrit.calculateConsistencyIndex(lamdaMax, n);
@@ -51,7 +51,7 @@ function calculateAltMatrix(matrix) {
         : matrix;
     const normalized = ahpAlt_1.AHPAlt.normalizeMatrixAlt(originalMatrix);
     const sumAlt = ahpAlt_1.AHPAlt.countTotalAlterEachColumn(originalMatrix);
-    const weightAlt = ahpAlt_1.AHPAlt.calculateCriteriaWeightAlt(originalMatrix);
+    const weightAlt = ahpAlt_1.AHPAlt.calculateCriteriaWeightAlt(normalized);
     const lamdaMax = ahpAlt_1.AHPAlt.calculateLambdaMax(originalMatrix, weightAlt);
     const n = ahpAlt_1.AHPAlt.getMatrixOrdersForAlt(originalMatrix);
     const Ci = ahpAlt_1.AHPAlt.calculateConsistencyIndexForAlt(lamdaMax, n);
