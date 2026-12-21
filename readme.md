@@ -105,7 +105,7 @@ for example to calculate alternatif Pairwise Comparison Matrices and if you just
 
 ```typescript
 import { calculateAltMatrix } from "ahp-calc";
-const altMatrix[] = [
+const altMatrix = [
   [
     ["1", "3", "2", "1/3"],
     ["1/3", "1", "1/3", "1/5"],
@@ -220,18 +220,18 @@ These represent the relative importance of each criterion:
 
 | Weight |
 | ------ |
-| 0.4535 |
-| 0.2826 |
-| 0.1486 |
-| 0.0725 |
-| 0.0429 |
+| 0.5035 |
+| 0.2573 |
+| 0.1261 |
+| 0.0651 |
+| 0.0480 |
 
 ## 📈 Summary
 
 - **Column Totals (for normalization):** `[1.819, 4.733, 9.666, 16.5, 18]`
-- **λ max:** `5.277`
-- **Consistency Index (CI):** `0.069`
-- **Consistency Ratio (CR):** `0.062`
+- **λ max:** `5.197`
+- **Consistency Index (CI):** `0.049`
+- **Consistency Ratio (CR):** `0.044`
 - **Random Index (RI):** `1.12`
 - ✅ **Consistency Check:** Matrix is consistent (CR ≤ 0.1)
 - **Number of criteria:** `5`
@@ -348,29 +348,29 @@ These represent the relative importance of each criterion:
 
 ## Weights from Alternative Matrices:
 
-- **Weight [0]:** [ '0.253', '0.075', '0.193', '0.479' ]
-- **Weight [1]:** [ '0.409', '0.173', '0.064', '0.353' ]
-- **Weight [2]:** [ '0.064', '0.173', '0.409', '0.353' ]
-- **Weight [3]:** [ '0.164', '0.403', '0.097', '0.336' ]
-- **Weight [4]:** [ '0.465', '0.248', '0.178', '0.109' ]
+- **Weight [0]:** [ '0.238', '0.078', '0.172', '0.512' ]
+- **Weight [1]:** [ '0.456', '0.152', '0.068', '0.324' ]
+- **Weight [2]:** [ '0.068', '0.152', '0.456', '0.324' ]
+- **Weight [3]:** [ '0.150', '0.435', '0.106', '0.309' ]
+- **Weight [4]:** [ '0.484', '0.231', '0.168', '0.117' ]
 
 ## Lambda Max:
 
-[ '4.132', '4.148', '4.148', '4.152', '4.140' ]
+[ '4.104', '4.104', '4.104', '4.121', '4.121' ]
 
 ## Consistency Index (CI):
 
-[ '0.044', '0.049', '0.049', '0.051', '0.047' ]
+[ '0.035', '0.035', '0.035', '0.04', '0.04' ]
 
 ## Random Index (RI): 0.9
 
 ## Consistency Ratio (CR):
 
-- **CR [0]:** 0.049 → Consistent? ✅ Yes
-- **CR [1]:** 0.054 → Consistent? ✅ Yes
-- **CR [2]:** 0.054 → Consistent? ✅ Yes
-- **CR [3]:** 0.057 → Consistent? ✅ Yes
-- **CR [4]:** 0.052 → Consistent? ✅ Yes
+- **CR [0]:** 0.039 → Consistent? ✅ Yes
+- **CR [1]:** 0.039 → Consistent? ✅ Yes
+- **CR [2]:** 0.039 → Consistent? ✅ Yes
+- **CR [3]:** 0.044 → Consistent? ✅ Yes
+- **CR [4]:** 0.044 → Consistent? ✅ Yes
 
 ## Overall Consistency Status: ✅ All Consistent
 
